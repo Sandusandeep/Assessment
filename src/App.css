@@ -36,3 +36,33 @@
     transform: rotate(360deg);
   }
 }
+table {
+  margin-left: 20%;
+  margin-top: 10%;
+  width: 110vw;
+  height: 30vh;
+  display: flex;
+  flex-direction: column;
+}
+.label-child {
+  display: flex;
+}
+thead {
+  border: 1px solid black;
+  flex-direction: row;
+}
+tbody {
+  border: 1px solid black;
+}
+th {
+  border: 1px solid black;
+  width: 100px;
+}
+td {
+  border: 1px solid black;
+  min-width: 100px;
+  justify-items: center;
+}
+.input-box {
+  width: 172px;
+}
